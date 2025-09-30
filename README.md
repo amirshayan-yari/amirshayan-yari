@@ -1,4 +1,4 @@
-# Hi there, I'm Shayan Yari 👋
+# Hi there, I'm Amir shayan Yari 👋
 
 I'm a passionate Python programmer on a journey to explore the worlds of Data Science and Cyber Security. I'm excited to learn and grow in these fields, and I'm always looking for new challenges and opportunities to expand my skills.
 
